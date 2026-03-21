@@ -90,15 +90,15 @@ public class Tycoon{
                         double s = commodities.get(choice - 1).forceFeedAmt(increase);
                         System.out.println("Are you sure you want to spend $ " + s + " to increase the price by " + increase + " ? (true/false)");
                         boolean confirm = input.nextBoolean();
-                        
+                        if (s > cash){
+                            System.out.println("You don't have enough cash to forcefeed that much! Forcefeed cancelled.");
+                            break;
+                        }
                         if (confirm){
                             cash -= commodities.get(choice - 1).forceFeed(increase);
                         }
                         else{
-                            if (s > cash){
-                                System.out.println("You don't have enough cash to forcefeed that much! Forcefeed cancelled.");
-                                break;
-                            }
+
                             System.out.println("Do you want to cancel the forcefeed (true) or try another number(false)?");
                             forceFeedCancel = input.nextBoolean();
                         }
