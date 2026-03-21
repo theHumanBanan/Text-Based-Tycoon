@@ -98,6 +98,7 @@ public class Commodity{
     }
     public double forceFeed(double increase){
         price += increase;
+
         return this.forceFeedAmt(increase);
     }
     public boolean isLocked(){
