@@ -44,6 +44,9 @@ public class Commodity{
     public double getPrice(){
         return price;
     }
+    public double returnNumDuplicates(){
+        return title - 1;
+    }
     public double  changePrice(){
         double change = (int)(Math.random() * 401) - 200;
         change /= 100;

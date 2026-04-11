@@ -18,3 +18,5 @@ Cows 70
 Rice 3
 Oats 4
 House 1500
+Boats 1000
+Brainrot 67

@@ -102,7 +102,6 @@ public class Tycoon{
                             cash -= commodities.get(choice - 1).forceFeed(increase);
                         }
                         else{
-
                             System.out.println("Do you want to cancel the forcefeed (true) or try another number(false)?");
                             forceFeedCancel = input.nextBoolean();
                         }
@@ -154,11 +153,11 @@ public class Tycoon{
             if(remTurns == 0){
                 System.out.println("Game over! You ended with $" + cash);
                 System.exit(0);
+                input.close();
             }
             if (remTurns == -1 && cash > 0){
                 remTurns = -1;
             }
-            input.close();
         }
     }
 }
