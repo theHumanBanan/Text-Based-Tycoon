@@ -1,7 +1,10 @@
 import java.util.Scanner;
 public class TBTRunner {
     public static void main(String[] args){
-        System.out.println("Welcome to Text-Based Tycoon!");
+        System.out.println("An Exponential Games Production");
+        wait(1000);
+        System.out.println("\n\n\n\n");
+        System.out.println("Welcome to Text-Based Tycoon! (v 1.1a)");
         System.out.println("Your goal is to get as much money as possible.");
         System.out.println("Select a difficulty level from 1-5, 5 is the hardest.");
         Scanner input = new Scanner(System.in);
