@@ -6,6 +6,7 @@ public class TBTRunner {
         System.out.println("Select a difficulty level from 1-5, 5 is the hardest.");
         Scanner input = new Scanner(System.in);
         int difficulty = input.nextInt();
+        input.close();
         double startCash = switch(difficulty){
             case 1 -> 250;
             case 2 -> 175;

@@ -36,6 +36,7 @@ public class Commodity{
             }
         }
         title = 1;
+        input.close();
     }
     public String getName(){
         return name;

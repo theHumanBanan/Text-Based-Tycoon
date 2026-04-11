@@ -87,6 +87,10 @@ public class Tycoon{
                        System.out.println("The commodity is currently at $ " + commodities.get(choice - 1).getPrice());
                         System.out.println("How much do you want the price to increase?");
                         double increase = input.nextDouble();
+                        if (increase == 0){
+                            System.out.println("Forcefeed cancelled.");
+                            break;
+                        }
                         double s = commodities.get(choice - 1).forceFeedAmt(increase);
                         System.out.println("Are you sure you want to spend $ " + s + " to increase the price by " + increase + " ? (true/false)");
                         boolean confirm = input.nextBoolean();
@@ -154,8 +158,7 @@ public class Tycoon{
             if (remTurns == -1 && cash > 0){
                 remTurns = -1;
             }
-            // unsent, push new comm
-            
+            input.close();
         }
     }
 }
